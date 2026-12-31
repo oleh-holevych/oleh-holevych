@@ -16,12 +16,12 @@ I take features from first requirements through architecture, testing and releas
 ## What I've worked on
  
 ### Louis Vuitton · Nov 2024 – Dec 2026
- 
+
+- Introduced AI-assisted code review, test generation and refactoring, cutting manual engineering effort by about **a quarter**.
+- Rebuilt the checkout steps with product and UX teams, lowering drop-off by **18.7%**.
 - Set the architecture guidelines and code review standards that let **five developers** each take features from planning to production.
 - Cut average response time from **900 ms to 80 ms** by caching frequently accessed data in Redis.
-- Rebuilt the checkout steps with product and UX teams, lowering drop-off by **18.7%**.
 - Kept views with **100,000+ records** smooth using virtual scrolling and server-side filtering.
-- Introduced AI-assisted code review, test generation and refactoring, cutting manual engineering effort by about **a quarter**.
  
 ### DriveHRIS · Jan 2021 – Nov 2024
  

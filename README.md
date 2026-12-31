@@ -11,7 +11,7 @@ I take features from first requirements through architecture, testing and releas
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
  
-**Get in touch:** [LinkedIn](https://www.linkedin.com/in/oleh-holevych/) · [holevych.oleh@gmail.com](mailto:holevych.oleh@gmail.com)
+**Get in touch:** [LinkedIn](https://www.linkedin.com/in/oleh-holevych/) · [holevych.oleh@gmail.com](mailto:holevych.oleh@gmail.com) · [Telegram](https://t.me/oleh_holevych) · [WhatsApp](https://wa.me/+48780151136)
  
 ## What I've worked on
  
